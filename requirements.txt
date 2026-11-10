@@ -3,3 +3,4 @@ torchvision
 numpy
 pillow
 jupyterlab
+matplotlib
