@@ -6,6 +6,11 @@ Ce projet utilise un réseau de neurones convolutif (CNN) avec PyTorch pour reco
 
 **Toute l’explication du projet se trouve dans le fichier Jupyter `deepfake_classifier.ipynb`.**
 
+## Auteurs
+
+- Rachid Iouaj ([@raciod](https://github.com/raciod))
+- Zakaria Arifi ([@ziko530](https://github.com/ziko530))
+
 ## Les fichiers
 
 | Fichier | Rôle |
